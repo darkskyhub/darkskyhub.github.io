@@ -58,6 +58,11 @@
   .sponsor-logo.on-light{width:auto;max-width:min(100%,240px);max-height:64px;background:#fff;padding:12px 16px;border-radius:4px}
   .card.featured .sponsor-desc{color:var(--text);font-size:18px}
   .sponsor-links{display:flex;flex-wrap:wrap;gap:10px}
+  .card-logo{display:flex;align-items:center;justify-content:center;background:#fff;border-radius:4px;padding:10px 14px;min-height:72px}
+  .card-logo.dark-plate{background:#0b1018}
+  .card-logo.bleed{padding:0;background:transparent;min-height:0}
+  .card-logo img{display:block;max-width:100%;width:auto;height:auto;max-height:56px;object-fit:contain}
+  .card-logo.bleed img{width:100%;max-height:none;border-radius:4px}
 </style>
 </head>
 <body>
@@ -83,24 +88,28 @@
 <div class="rule"></div>
 <div class="grid">
 <article class="card">
+<div class="card-logo"><img src="../assets/logos/ampol.svg" alt="Ampol logo" width="109" height="109"></div>
 <h3>Ampol Foodary Coonabarabran</h3>
 <p class="address">85-87 John Street, Coonabarabran NSW 2357</p>
 <a class="phone" href="tel:+61268421340">02 6842 1340</a>
 <p class="website">Website: <span>locations.ampol.com.au/en/ampol-foodary-coonabarabran</span></p>
 </article>
 <article class="card">
+<div class="card-logo"><img src="../assets/logos/carlos-iga.svg" alt="Carlo's IGA Coonabarabran logo" width="240" height="240"></div>
 <h3>Carlo's IGA Coonabarabran</h3>
 <p class="address">64 Dalgarno Street, Coonabarabran NSW 2357</p>
 <a class="phone" href="tel:+61268421441">02 6842 1441</a>
 <p class="website">Website: <span>www.carlosiga.com.au/stores/carlos-iga-coonabarabran</span></p>
 </article>
 <article class="card">
+<div class="card-logo"><img src="../assets/logos/shell.svg" alt="Shell logo" width="24" height="22"></div>
 <h3>Shell Reddy Express Coonabarabran</h3>
 <p class="address">2-6 Johns Street, Coonabarabran NSW 2357</p>
 <a class="phone" href="tel:+61258237806">02 5823 7806</a>
 <p class="website">Website: <span>find.shell.com/au/fuel/10110787-shell-reddy-express-coonabarabran</span></p>
 </article>
 <article class="card">
+<div class="card-logo"><img src="../assets/logos/woolworths.svg" alt="Woolworths logo" width="460" height="100"></div>
 <h3>Woolworths Coonabarabran</h3>
 <p class="address">35 Dalgarno Street, Coonabarabran NSW 2357</p>
 <a class="phone" href="tel:+61258816000">02 5881 6000</a>

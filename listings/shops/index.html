@@ -58,6 +58,11 @@
   .sponsor-logo.on-light{width:auto;max-width:min(100%,240px);max-height:64px;background:#fff;padding:12px 16px;border-radius:4px}
   .card.featured .sponsor-desc{color:var(--text);font-size:18px}
   .sponsor-links{display:flex;flex-wrap:wrap;gap:10px}
+  .card-logo{display:flex;align-items:center;justify-content:center;background:#fff;border-radius:4px;padding:10px 14px;min-height:72px}
+  .card-logo.dark-plate{background:#0b1018}
+  .card-logo.bleed{padding:0;background:transparent;min-height:0}
+  .card-logo img{display:block;max-width:100%;width:auto;height:auto;max-height:56px;object-fit:contain}
+  .card-logo.bleed img{width:100%;max-height:none;border-radius:4px}
 </style>
 </head>
 <body>
@@ -79,7 +84,7 @@
   <div class="rule"></div>
   <p class="intro"><strong>Gift shops, electrical, hardware and mechanical services in Coonabarabran.</strong> Please confirm opening hours by phone before you visit.</p>
   <div class="featured-wrap">
-<p class="sponsor-note">Basic listings are free. Silver and Gold listings add a link, description and logo.</p>
+<p class="sponsor-note">Basic listings are free. Silver and Gold listings add a clickable link and a short description. Logos are shown from a business's own website where we could find one.</p>
 <article class="card featured">
 <p class="sponsor-tag">Gold listing (example of a sponsor listing)</p>
 <img class="sponsor-logo on-light" src="../assets/logos/betta.svg" alt="Betta logo" width="149" height="48">
@@ -99,6 +104,7 @@
 <a class="phone" href="tel:+61268422660">02 6842 2660</a>
 </article>
 <article class="card">
+<div class="card-logo"><img src="../assets/logos/space.svg" alt="SPACE logo" width="240" height="240"></div>
 <h3>SPACE</h3>
 <p>A not-for-profit social enterprise art gallery and creative space.</p>
 <p class="address">41 Dalgarno Street, Coonabarabran NSW 2357</p>
@@ -116,6 +122,7 @@
 <div class="rule"></div>
 <div class="grid">
 <article class="card">
+<div class="card-logo"><img src="../assets/logos/betta.svg" alt="Betta logo" width="149" height="48"></div>
 <h3>Coonabarabran Betta</h3>
 <p class="address">37 Dalgarno Street, Coonabarabran NSW 2357</p>
 <a class="phone" href="tel:+61268421427">02 6842 1427</a>
@@ -143,6 +150,7 @@
 <div class="rule"></div>
 <div class="grid">
 <article class="card">
+<div class="card-logo"><img src="../assets/logos/barrons-tyre-and-mechanical.svg" alt="Barron's Tyre &amp; Mechanical Services logo" width="561" height="150"></div>
 <h3>Barron's Tyre &amp; Mechanical Services</h3>
 <p class="address">76 Dalgarno Street, Coonabarabran NSW 2357</p>
 <a class="phone" href="tel:+61268421707">02 6842 1707</a>

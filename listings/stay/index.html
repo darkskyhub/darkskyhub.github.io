@@ -58,6 +58,11 @@
   .sponsor-logo.on-light{width:auto;max-width:min(100%,240px);max-height:64px;background:#fff;padding:12px 16px;border-radius:4px}
   .card.featured .sponsor-desc{color:var(--text);font-size:18px}
   .sponsor-links{display:flex;flex-wrap:wrap;gap:10px}
+  .card-logo{display:flex;align-items:center;justify-content:center;background:#fff;border-radius:4px;padding:10px 14px;min-height:72px}
+  .card-logo.dark-plate{background:#0b1018}
+  .card-logo.bleed{padding:0;background:transparent;min-height:0}
+  .card-logo img{display:block;max-width:100%;width:auto;height:auto;max-height:56px;object-fit:contain}
+  .card-logo.bleed img{width:100%;max-height:none;border-radius:4px}
 </style>
 </head>
 <body>
@@ -79,7 +84,7 @@
   <div class="rule"></div>
   <p class="intro"><strong>Places to stay in and around Coonabarabran,</strong> a base for Warrumbungle National Park and the night sky. Confirm rooms, sites and opening times directly with each provider.</p>
   <div class="featured-wrap">
-<p class="sponsor-note">Basic listings are free. Silver and Gold listings add a link, description and logo.</p>
+<p class="sponsor-note">Basic listings are free. Silver and Gold listings add a clickable link and a short description. Logos are shown from a business's own website where we could find one.</p>
 <article class="card featured">
 <p class="sponsor-tag">Gold listing (example of a sponsor listing)</p>
 <img class="sponsor-logo dark-field" src="../assets/logos/bubble-hotel.svg" alt="Bubble Hotel logo" width="800" height="452">
@@ -91,36 +96,42 @@
 </article></div>
 <div class="grid">
 <article class="card">
+<div class="card-logo"><img src="../assets/logos/acacia-motor-lodge.svg" alt="Acacia Motor Lodge logo" width="411" height="150"></div>
 <h3>Acacia Motor Lodge</h3>
 <p class="address">10 John Street, Coonabarabran NSW 2357</p>
 <div class="phones"><a class="phone" href="tel:+61268421922">02 6842 1922</a><a class="phone" href="tel:+61422559986">0422 559 986</a></div>
 <p class="website">Website: <span>www.acaciamotorlodge.com.au</span></p>
 </article>
 <article class="card">
+<div class="card-logo bleed"><img src="../assets/logos/bubble-hotel.svg" alt="Bubble Hotel logo" width="800" height="452"></div>
 <h3>Bubble Hotel Coonabarabran</h3>
 <p class="address">221 Tibuc Road, Coonabarabran NSW 2357</p>
 <a class="phone" href="tel:+61403242618">0403 242 618</a>
 <p class="website">Website: <span>www.bubblehotel.com.au</span></p>
 </article>
 <article class="card">
+<div class="card-logo"><img src="../assets/logos/clock-tower-motor-inn.svg" alt="Clock Tower Motor Inn logo" width="400" height="200"></div>
 <h3>Clock Tower Motor Inn</h3>
 <p class="address">47 Dalgarno Street, Coonabarabran NSW 2357</p>
 <a class="phone" href="tel:+61268422444">02 6842 2444</a>
 <p class="website">Website: <span>www.clocktowermotorinn.com.au</span></p>
 </article>
 <article class="card">
+<div class="card-logo dark-plate"><img src="../assets/logos/dark-sky-eco-retreat.svg" alt="Dark Sky Eco Retreat logo" width="800" height="171"></div>
 <h3>Dark Sky Eco Retreat</h3>
 <p class="address">68 Carmichael Lane, Coonabarabran NSW 2357</p>
 <a class="phone" href="tel:+61450511580">0450 511 580</a>
 <p class="website">Website: <span>www.darkskyeco.com.au</span></p>
 </article>
 <article class="card">
+<div class="card-logo"><img src="../assets/logos/getaway-tourist-park.svg" alt="Getaway Tourist Park logo" width="440" height="150"></div>
 <h3>Getaway Tourist Park</h3>
 <p class="address">9286 Newell Highway, Coonabarabran NSW 2357</p>
 <a class="phone" href="tel:+61268421773">02 6842 1773</a>
 <p class="website">Website: <span>www.getawaytouristpark.net</span></p>
 </article>
 <article class="card">
+<div class="card-logo"><img src="../assets/logos/npws.svg" alt="NSW National Parks and Wildlife Service logo" width="65" height="58"></div>
 <h3>NSW National Parks and Wildlife Service, Warrumbungle National Park</h3>
 <p>Camping and other park accommodation, including Camp Blackman at 4263 John Renshaw Parkway. Visitor Centre 02 6825 4364 (9am to 4pm daily, closed Christmas Day). Bookings through the National Parks Contact Centre on 1300 072 757 (7am to 7pm daily).</p>
 <p class="address">Warrumbungle Visitor Centre, 4261 John Renshaw Parkway, Warrumbungle NSW 2828</p>
@@ -128,6 +139,7 @@
 <p class="website">Website: <span>www.nationalparks.nsw.gov.au/visit-a-park/parks/warrumbungle-national-park</span></p>
 </article>
 <article class="card">
+<div class="card-logo"><img src="../assets/logos/pilliga-pottery.svg" alt="Pilliga Pottery Creative Farmstay logo" width="604" height="200"></div>
 <h3>Pilliga Pottery Creative Farmstay</h3>
 <p>Farmstay accommodation and camping are offered on the property, as well as the pottery and cafe.</p>
 <p class="address">2630 Dandry Road, Coonabarabran NSW 2357</p>
@@ -135,12 +147,14 @@
 <p class="website">Website: <span>www.pilligapottery.com.au</span></p>
 </article>
 <article class="card">
+<div class="card-logo dark-plate"><img src="../assets/logos/skywatch-observatory.svg" alt="Skywatch Observatory logo" width="180" height="180"></div>
 <h3>Skywatch Observatory Domestay</h3>
 <p>A private suite stay outside Coonabarabran, with the night sky tour and planetarium included in the booking.</p>
 
 <p class="website">Website: <span>skywatchobservatory.com</span></p>
 </article>
 <article class="card">
+<div class="card-logo"><img src="../assets/logos/warrumbungles-mountain-motel.svg" alt="Warrumbungles Mountain Motel logo" width="282" height="200"></div>
 <h3>Warrumbungles Mountain Motel</h3>
 <p class="address">882 Timor Road, Coonabarabran NSW 2357</p>
 <a class="phone" href="tel:+61268421832">02 6842 1832</a>
