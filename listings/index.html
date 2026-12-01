@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local listings | Dark Sky Hub</title>
+<meta name="description" content="Places to stay, eat, get supplies, and find medical and emergency help in Coonabarabran, plus skywatching sessions.">
+<link rel="icon" href="assets/hub.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#000;--bar:#070119;--purple:#7461c4;--purple-deep:#604c9e;--text:#ecebed;--muted:#a9a6b0;--card:#0c0a14;--line:#2a2540}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--text);font-family:'Source Sans 3','Source Sans Pro',Arial,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  header{background:var(--bar);padding:14px 20px;display:flex;align-items:center;gap:14px}
+  header img{width:56px;height:56px;border-radius:50%}
+  header .brand{text-decoration:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+  nav.cats{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:12px 16px 14px;background:var(--bar);border-top:1px solid var(--line)}
+  nav.cats a{display:inline-block;text-decoration:none;color:var(--muted);font-size:15px;font-weight:600;padding:10px 12px;border-radius:3px;border:1px solid transparent}
+  nav.cats a[aria-current="page"]{color:#fff;border-color:var(--purple)}
+  nav.cats a:hover,nav.cats a:focus{color:#fff}
+  main{max-width:1080px;margin:0 auto;padding:36px 20px 20px}
+  h1,h2{font-family:'Playfair Display',Georgia,serif;font-weight:400;color:var(--purple);text-align:center;margin:0}
+  h1{font-size:clamp(32px,7vw,48px);line-height:1.15}
+  .rule{width:48px;height:1px;background:#444;margin:20px auto 24px}
+  .intro{max-width:680px;margin:0 auto 12px;text-align:center;color:var(--muted)}
+  .intro strong{color:var(--text);font-weight:600}
+  .grid{display:grid;gap:18px;grid-template-columns:1fr;margin-top:28px}
+  @media(min-width:720px){.grid{grid-template-columns:repeat(2,1fr)}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px;display:flex;flex-direction:column;gap:12px}
+  .card h2,.card h3{margin:0;font-family:'Source Sans 3','Source Sans Pro',Arial,sans-serif;font-size:22px;font-weight:600;color:#fff;text-align:left}
+  .card p{margin:0;color:var(--muted);font-size:17px}
+  .address{color:var(--text)}
+  .phone{display:inline-flex;align-items:center;justify-content:center;align-self:flex-start;min-height:48px;padding:12px 18px;border:1px solid #fff;border-radius:3px;font-size:22px;font-weight:700;letter-spacing:.03em;text-decoration:none;color:#fff;line-height:1.2}
+  .phone:hover,.phone:focus{background:#fff;color:#000}
+  .phones{display:flex;flex-wrap:wrap;gap:10px}
+  .website,.label{color:var(--muted);font-size:16px;word-break:break-word}
+  .website span{color:var(--text)}
+  .note{max-width:680px;margin:44px auto 0;text-align:center;color:var(--muted);font-size:16px}
+  footer{margin-top:56px;background:var(--bar);padding:28px 20px;text-align:center;color:var(--muted);font-size:15px}
+  footer .name{font-family:'Playfair Display',Georgia,serif;color:var(--purple);font-size:22px;display:block;margin-bottom:6px}
+  footer a{color:var(--text)}
+  .emergency{grid-column:1/-1;text-align:center;align-items:center;padding:28px 22px;border-color:var(--purple)}
+  .emergency h2{text-align:center;font-size:clamp(26px,6vw,36px);font-family:'Playfair Display',Georgia,serif;font-weight:400;color:var(--purple)}
+  .phone.huge{font-size:clamp(52px,18vw,84px);padding:18px 28px;min-height:88px;letter-spacing:.08em}
+  .btn{display:inline-flex;align-items:center;justify-content:center;align-self:flex-start;min-height:48px;padding:12px 18px;border:1px solid #fff;border-radius:3px;font-size:15px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#fff}
+  .btn:hover,.btn:focus{background:#fff;color:#000}
+  .section-head{margin-top:48px;text-align:center}
+  .section-head h2{font-size:clamp(26px,5.5vw,36px)}
+</style>
+</head>
+<body>
+<header>
+  <a href="https://darkskyhub.com.au"><img src="assets/hub.svg" alt="Dark Sky Hub"></a>
+  <a class="brand" href="https://darkskyhub.com.au">Dark Sky Hub</a>
+</header>
+<nav class="cats" aria-label="Listing pages">
+<a href="index.html" aria-current="page">Listings</a>
+<a href="https://darkskyeco.github.io/skywatching/">Skywatching</a>
+<a href="stay/">Places to stay</a>
+<a href="eat/">Places to eat</a>
+<a href="supplies/">Places to get supplies</a>
+<a href="emergency/">Medical and emergency</a>
+</nav>
+<main>
+  <h1>Local listings</h1>
+  <div class="rule"></div>
+  <p class="intro"><strong>Coonabarabran is a good base for dark-sky and daytime visiting.</strong> These pages list local places to stay, eat and get supplies, and where to find medical and emergency help. There is also a page for skywatching sessions. Check details directly with each provider.</p>
+  <div class="grid">
+<article class="card">
+<h2>Skywatching</h2>
+<p>Local skywatching sessions in Coonabarabran and the Warrumbungles.</p>
+<a class="btn" href="https://darkskyeco.github.io/skywatching/">Open skywatching listings</a>
+</article>
+<article class="card">
+<h2>Places to stay</h2>
+<p>Motels, parks, farmstays, park camping and other places to stay around Coonabarabran.</p>
+<a class="btn" href="stay/">Open places to stay</a>
+</article>
+<article class="card">
+<h2>Places to eat</h2>
+<p>Cafes, takeaway, hotels and clubs in town.</p>
+<a class="btn" href="eat/">Open places to eat</a>
+</article>
+<article class="card">
+<h2>Places to get supplies</h2>
+<p>Supermarkets and service stations for groceries, fuel and everyday supplies.</p>
+<a class="btn" href="supplies/">Open places to get supplies</a>
+</article>
+<article class="card">
+<h2>Medical and emergency services</h2>
+<p>Triple Zero, police, fire, ambulance, SES, rural fire, hospital, clinics, pharmacies and dental care.</p>
+<a class="btn" href="emergency/">Open medical and emergency services</a>
+</article>
+</div>
+  <p class="note">Listed free by Dark Sky Hub. Details checked December 2026; please confirm opening hours by phone.</p>
+</main>
+<footer>
+  <span class="name">Dark Sky Hub</span>
+  <a href="mailto:info@darkskyhub.com.au">info@darkskyhub.com.au</a><br>
+  <a href="https://www.darkskyhub.com.au">www.darkskyhub.com.au</a>
+</footer>
+</body>
+</html>

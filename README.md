@@ -1,2 +1,7 @@
-# darkskyhub.github.io
-Dark Sky Hub public GitHub Pages site for local listings and other Hub pages that are not standalone apps.
+Dark Sky Hub GitHub Pages site (organisation).
+
+Local listings are published at:
+
+https://darkskyhub.github.io/listings/
+
+Existing Hub apps stay in their own project repositories and are not changed by this site.
