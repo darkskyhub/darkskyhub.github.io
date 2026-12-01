@@ -49,6 +49,15 @@
   .btn:hover,.btn:focus{background:#fff;color:#000}
   .section-head{margin-top:48px;text-align:center}
   .section-head h2{font-size:clamp(26px,5.5vw,36px)}
+  .featured-wrap{margin-top:28px}
+  .sponsor-note{max-width:680px;margin:0 auto 16px;text-align:center;color:var(--muted);font-size:16px}
+  .card.featured{gap:16px;padding:24px 22px 26px;border-color:#8a7844;max-width:680px;margin:0 auto}
+  .sponsor-tag{margin:0;font-size:13px;letter-spacing:.03em;color:#c6b07a;font-weight:600}
+  .sponsor-logo{display:block;max-width:100%;height:auto}
+  .sponsor-logo.dark-field{width:100%;border-radius:4px;background:#0b1018}
+  .sponsor-logo.on-light{width:auto;max-width:min(100%,240px);max-height:64px;background:#fff;padding:12px 16px;border-radius:4px}
+  .card.featured .sponsor-desc{color:var(--text);font-size:18px}
+  .sponsor-links{display:flex;flex-wrap:wrap;gap:10px}
 </style>
 </head>
 <body>
@@ -69,7 +78,18 @@
   <h1>Places to stay</h1>
   <div class="rule"></div>
   <p class="intro"><strong>Places to stay in and around Coonabarabran,</strong> a base for Warrumbungle National Park and the night sky. Confirm rooms, sites and opening times directly with each provider.</p>
-  <div class="grid">
+  <div class="featured-wrap">
+<p class="sponsor-note">Basic listings are free. Silver and Gold listings add a link, description and logo.</p>
+<article class="card featured">
+<p class="sponsor-tag">Gold listing (example of a sponsor listing)</p>
+<img class="sponsor-logo dark-field" src="../assets/logos/bubble-hotel.webp" alt="Bubble Hotel logo" width="800" height="452">
+<h2>Bubble Hotel Coonabarabran</h2>
+<p class="sponsor-desc">Hidden away on our 265-acre property, Bubble Hotel Coonabarabran offers a unique off-grid glamping experience where you can stargaze from the comfort of your bed. The bubble is constructed from hail-proof polycarbonate and is powered by solar and battery. It is located just 20 km from Coonabarabran, near Warrumbungle National Park.</p>
+<p class="address">221 Tibuc Road, Coonabarabran NSW 2357</p>
+<a class="phone" href="tel:+61403242618">0403 242 618</a>
+<div class="sponsor-links"><a class="btn" href="https://www.bubblehotel.com.au/">Website</a><a class="btn" href="https://pms.getfelix.com.au/booking2.php?propid=251514&amp;layout=1">Book now</a></div>
+</article></div>
+<div class="grid">
 <article class="card">
 <h3>Acacia Motor Lodge</h3>
 <p class="address">10 John Street, Coonabarabran NSW 2357</p>
@@ -79,8 +99,8 @@
 <article class="card">
 <h3>Bubble Hotel Coonabarabran</h3>
 <p class="address">221 Tibuc Road, Coonabarabran NSW 2357</p>
-
-<p class="website">Website: <span>booking.com/hotel/au/bubble.en-gb.html</span></p>
+<a class="phone" href="tel:+61403242618">0403 242 618</a>
+<p class="website">Website: <span>www.bubblehotel.com.au</span></p>
 </article>
 <article class="card">
 <h3>Clock Tower Motor Inn</h3>
