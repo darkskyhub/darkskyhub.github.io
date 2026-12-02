@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Places to get supplies in Coonabarabran | Dark Sky Hub</title>
+<title>Places to get supplies in Coonabarabran | Visitors Guide to Local Services and Supporters of Dark Sky Hub</title>
 <meta name="description" content="Supermarkets, service stations and butchers in Coonabarabran for groceries, fuel and everyday supplies.">
 <link rel="icon" href="../assets/hub.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,6 +24,8 @@
   main{max-width:1080px;margin:0 auto;padding:36px 20px 20px}
   h1,h2{font-family:'Playfair Display',Georgia,serif;font-weight:400;color:var(--purple);text-align:center;margin:0}
   h1{font-size:clamp(32px,7vw,48px);line-height:1.15}
+  h1.wide{font-size:clamp(26px,6vw,40px)}
+  .eyebrow{text-align:center;text-transform:uppercase;letter-spacing:.14em;font-size:13px;font-weight:600;color:var(--muted);margin:0 0 10px}
   .rule{width:48px;height:1px;background:#444;margin:20px auto 24px}
   .intro{max-width:680px;margin:0 auto 12px;text-align:center;color:var(--muted)}
   .intro strong{color:var(--text);font-weight:600}
@@ -49,15 +51,9 @@
   .btn:hover,.btn:focus{background:#fff;color:#000}
   .section-head{margin-top:48px;text-align:center}
   .section-head h2{font-size:clamp(26px,5.5vw,36px)}
-  .featured-wrap{margin-top:28px}
-  .sponsor-note{max-width:680px;margin:0 auto 16px;text-align:center;color:var(--muted);font-size:16px}
-  .card.featured{gap:16px;padding:24px 22px 26px;border-color:#8a7844;max-width:680px;margin:0 auto}
-  .sponsor-tag{margin:0;font-size:13px;letter-spacing:.03em;color:#c6b07a;font-weight:600}
-  .sponsor-logo{display:block;max-width:100%;height:auto}
-  .sponsor-logo.dark-field{width:100%;border-radius:4px;background:#0b1018}
-  .sponsor-logo.on-light{width:auto;max-width:min(100%,240px);max-height:64px;background:#fff;padding:12px 16px;border-radius:4px}
-  .card.featured .sponsor-desc{color:var(--text);font-size:18px}
-  .sponsor-links{display:flex;flex-wrap:wrap;gap:10px}
+  .card.rich{gap:14px}
+  .card-desc{color:var(--text);font-size:17px}
+  .card-links{display:flex;flex-wrap:wrap;gap:10px}
   .card-logo{display:flex;align-items:center;justify-content:center;background:#fff;border-radius:4px;padding:10px 14px;min-height:72px}
   .card-logo.dark-plate{background:#0b1018}
   .card-logo.bleed{padding:0;background:transparent;min-height:0}
@@ -71,7 +67,7 @@
   <a class="brand" href="https://darkskyhub.com.au">Dark Sky Hub</a>
 </header>
 <nav class="cats" aria-label="Listing pages">
-<a href="../index.html">Listings</a>
+<a href="../index.html">Directory</a>
 <a href="https://darkskyeco.github.io/skywatching/">Skywatching</a>
 <a href="../stay/">Places to stay</a>
 <a href="../eat/">Places to eat</a>
@@ -80,9 +76,10 @@
 <a href="../emergency/">Medical and emergency</a>
 </nav>
 <main>
+  <p class="eyebrow">Directory</p>
   <h1>Places to get supplies</h1>
   <div class="rule"></div>
-  <p class="intro"><strong>Supermarkets, service stations and butchers in Coonabarabran</strong> for groceries, fuel and everyday supplies. Please confirm opening hours by phone before you visit.</p>
+  <p class="intro"><strong>Supermarkets, service stations and butchers in Coonabarabran</strong> for groceries, fuel and everyday supplies. This page is part of the Visitors Guide to Local Services and Supporters of Dark Sky Hub. Please confirm opening hours by phone before you visit.</p>
   <section class="section-head" aria-labelledby="supermarkets-and-service-stations">
 <h2 id="supermarkets-and-service-stations">Supermarkets and service stations</h2>
 <div class="rule"></div>
@@ -90,6 +87,7 @@
 <article class="card">
 <div class="card-logo"><img src="../assets/logos/ampol.svg" alt="Ampol logo" width="109" height="109"></div>
 <h3>Ampol Foodary Coonabarabran</h3>
+<p class="card-desc">An Ampol service station with a Foodary shop.</p>
 <p class="address">85-87 John Street, Coonabarabran NSW 2357</p>
 <a class="phone" href="tel:+61268421340">02 6842 1340</a>
 <p class="website">Website: <span>locations.ampol.com.au/en/ampol-foodary-coonabarabran</span></p>
@@ -97,6 +95,7 @@
 <article class="card">
 <div class="card-logo"><img src="../assets/logos/carlos-iga.svg" alt="Carlo's IGA Coonabarabran logo" width="240" height="240"></div>
 <h3>Carlo's IGA Coonabarabran</h3>
+<p class="card-desc">A family-owned grocery store in Coonabarabran.</p>
 <p class="address">64 Dalgarno Street, Coonabarabran NSW 2357</p>
 <a class="phone" href="tel:+61268421441">02 6842 1441</a>
 <p class="website">Website: <span>www.carlosiga.com.au/stores/carlos-iga-coonabarabran</span></p>
@@ -104,6 +103,7 @@
 <article class="card">
 <div class="card-logo"><img src="../assets/logos/shell.svg" alt="Shell logo" width="24" height="22"></div>
 <h3>Shell Reddy Express Coonabarabran</h3>
+<p class="card-desc">A service station with a shop and a toilet.</p>
 <p class="address">2-6 Johns Street, Coonabarabran NSW 2357</p>
 <a class="phone" href="tel:+61258237806">02 5823 7806</a>
 <p class="website">Website: <span>find.shell.com/au/fuel/10110787-shell-reddy-express-coonabarabran</span></p>
@@ -111,6 +111,7 @@
 <article class="card">
 <div class="card-logo"><img src="../assets/logos/woolworths.svg" alt="Woolworths logo" width="460" height="100"></div>
 <h3>Woolworths Coonabarabran</h3>
+<p class="card-desc">A Woolworths supermarket.</p>
 <p class="address">35 Dalgarno Street, Coonabarabran NSW 2357</p>
 <a class="phone" href="tel:+61258816000">02 5881 6000</a>
 <p class="website">Website: <span>www.woolworths.com.au/shop/storelocator/nsw-coonabarabran-1191</span></p>
@@ -122,16 +123,18 @@
 <div class="grid">
 <article class="card">
 <h3>Boysie's Butchery</h3>
+<p>Butcher.</p>
 <p class="address">52 Dalgarno Street, Coonabarabran NSW 2357</p>
 <a class="phone" href="tel:+61268421163">02 6842 1163</a>
 </article>
 <article class="card">
 <h3>Krystie's Quality Meats</h3>
+<p>Butcher.</p>
 <p class="address">34 John Street, Coonabarabran NSW 2357</p>
 <a class="phone" href="tel:+61268421555">02 6842 1555</a>
 </article>
 </div></section>
-  <p class="note">Listed free by Dark Sky Hub. Details checked December 2026; please confirm opening hours by phone.</p>
+  <p class="note">Compiled from publicly available information. To update or remove a listing, contact <a href="mailto:info@darkskyhub.com.au">info@darkskyhub.com.au</a>.</p>
 </main>
 <footer>
   <span class="name">Dark Sky Hub</span>
