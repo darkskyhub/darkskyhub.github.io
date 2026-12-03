@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Places to eat in Coonabarabran | Visitors Guide to Local Services and Supporters of Dark Sky Hub</title>
+<title>Places to eat in Coonabarabran | Local Services and Supporters of Dark Sky Hub</title>
 <meta name="description" content="Places to eat in Coonabarabran, from cafes, the bakery and takeaway to hotels and clubs.">
 <link rel="icon" href="../assets/hub.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -60,6 +60,26 @@
   .card-logo.bleed{padding:0;background:transparent;min-height:0}
   .card-logo img{display:block;max-width:100%;width:auto;height:auto;max-height:56px;object-fit:contain}
   .card-logo.bleed img{width:100%;max-height:none;border-radius:4px}
+
+  .free-head{margin-top:56px;text-align:center}
+  .free-head h2{font-size:clamp(26px,5.5vw,36px)}
+  .free-sub{font-family:'Source Sans 3','Source Sans Pro',Arial,sans-serif;font-size:20px;font-weight:600;color:#fff;text-align:left;margin:34px 0 4px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  .free-note{color:var(--muted);font-size:16px;margin:6px 0 0}
+  ul.free-list{list-style:none;margin:0;padding:0}
+  ul.free-list>li{border-bottom:1px solid var(--line);padding:16px 2px}
+  .free-name{font-size:20px;font-weight:600;color:#fff;margin:0 0 4px}
+  .free-type{color:var(--muted);font-size:15px;margin:0 0 4px}
+  .free-links{display:flex;flex-direction:column;gap:0}
+  .free-links a{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--text);text-decoration:none;font-size:17px;word-break:break-word;overflow-wrap:anywhere}
+  .free-links a span{border-bottom:1px solid #4a4466}
+  .free-links a:hover span,.free-links a:focus span{border-bottom-color:#fff}
+  .free-links svg{flex:0 0 22px;width:22px;height:22px;fill:none;stroke:var(--purple);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  @media(min-width:900px){
+    ul.free-list>li{display:grid;grid-template-columns:minmax(220px,1.1fr) 3fr;gap:4px 24px;align-items:start}
+    .free-name{grid-column:1}
+    .free-type{grid-column:1}
+    .free-links{grid-column:2;grid-row:1/span 2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+  }
 </style>
 </head>
 <body>
@@ -80,13 +100,19 @@
   <p class="eyebrow">Directory</p>
   <h1>Places to eat</h1>
   <div class="rule"></div>
-  <p class="intro"><strong>Places to eat in Coonabarabran,</strong> from cafes, the bakery and takeaway to hotels and clubs. This page is part of the Visitors Guide to Local Services and Supporters of Dark Sky Hub. Please confirm opening hours by phone before you visit.</p>
+  <p class="intro"><strong>Places to eat in Coonabarabran,</strong> from cafes, the bakery and takeaway to hotels and clubs. This page is part of the Dark Sky Hub Directory of Local Services and Supporters. Please confirm opening hours by phone before you visit.</p>
   <div class="grid">
 <article class="card">
 <h3>Cardians Coffee Lounge</h3>
 <p>Coffee lounge.</p>
 <p class="address">90 John Street, Coonabarabran NSW 2357</p>
 <div class="card-links"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Cardians+Coffee+Lounge%2C+90+John+Street%2C+Coonabarabran+NSW+2357" target="_blank" rel="noopener">Directions</a><a class="btn" href="tel:+61268421897">Call</a></div>
+</article>
+<article class="card">
+<h3>Coona Fish &amp; Chips Shop</h3>
+<p>Fish and chips takeaway.</p>
+<p class="address">66 John Street, Coonabarabran NSW 2357</p>
+<div class="card-links"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Coona+Fish+%26+Chips+Shop%2C+66+John+Street%2C+Coonabarabran+NSW+2357" target="_blank" rel="noopener">Directions</a><a class="btn" href="tel:+61268421618">Call</a></div>
 </article>
 <article class="card">
 <h3>Coonabarabran Bakery</h3>
@@ -134,6 +160,18 @@
 <div class="card-links"><a class="btn" href="https://www.imperialhotelcoonabarabran.com.au/" target="_blank" rel="noopener">Website</a><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Imperial+Hotel+Coonabarabran%2C+70+John+Street%2C+Coonabarabran+NSW+2357" target="_blank" rel="noopener">Directions</a><a class="btn" href="tel:+61268421023">Call</a></div>
 </article>
 <article class="card">
+<h3>Lotus Chinese Restaurant</h3>
+<p>Chinese restaurant at the Coonabarabran Golf Club. Open Tuesday to Sunday; takeaway and bookings by phone.</p>
+<p class="address">Coonabarabran Golf Club, 188 River Road, Coonabarabran NSW 2357</p>
+<div class="card-links"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Lotus+Chinese+Restaurant%2C+188+River+Road%2C+Coonabarabran+NSW+2357" target="_blank" rel="noopener">Directions</a><a class="btn" href="tel:+61268421769">Call</a></div>
+</article>
+<article class="card">
+<h3>Me &amp; Co Coffee</h3>
+<p>Cafe inside the SPACE art gallery.</p>
+<p class="address">41 Dalgarno Street, Coonabarabran NSW 2357</p>
+<div class="card-links"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Me+%26+Co+Coffee%2C+41+Dalgarno+Street%2C+Coonabarabran+NSW+2357" target="_blank" rel="noopener">Directions</a><a class="btn" href="tel:+61467017406">Call</a></div>
+</article>
+<article class="card">
 <div class="card-logo"><img src="../assets/logos/royal-hotel-coonabarabran.svg" alt="Royal Hotel Coonabarabran logo" width="667" height="200"></div>
 <h3>Royal Hotel Coonabarabran</h3>
 <p class="card-desc">A hotel on John Street, with a kitchen serving lunch and dinner.</p>
@@ -146,6 +184,12 @@
 <p>A Subway sandwich shop.</p>
 <p class="address">Shop 2, 77 John Street, Coonabarabran NSW 2357</p>
 <div class="card-links"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Subway+Coonabarabran%2C+Shop+2%2C+77+John+Street%2C+Coonabarabran+NSW+2357" target="_blank" rel="noopener">Directions</a><a class="btn" href="tel:+61268425625">Call</a></div>
+</article>
+<article class="card">
+<h3>The Great Wall Chinese Restaurant</h3>
+<p>Chinese restaurant at the Coonabarabran Bowling Club. Dine in or takeaway.</p>
+<p class="address">Coonabarabran Bowling Club, Edwards Street, Coonabarabran NSW 2357</p>
+<div class="card-links"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Coonabarabran+Bowling+Club%2C+Edwards+Street%2C+Coonabarabran+NSW+2357" target="_blank" rel="noopener">Directions</a><a class="btn" href="tel:+61268421041">Call</a></div>
 </article>
 <article class="card">
 <h3>The Hive Coonabarabran</h3>
