@@ -5,17 +5,46 @@
     "today": "HIGH",
     "tomorrow": "HIGH"
   },
-  "district": "North Western",
+  "district": "North Western + Upper Central West Plains",
+  "districts": {
+    "North Western": {
+      "today": "HIGH",
+      "tomorrow": "HIGH",
+      "total_fire_ban": {
+        "today": "NO",
+        "tomorrow": "NO"
+      }
+    },
+    "Upper Central West Plains": {
+      "today": "HIGH",
+      "tomorrow": "HIGH",
+      "total_fire_ban": {
+        "today": "NO",
+        "tomorrow": "NO"
+      }
+    }
+  },
   "facebook": "https://www.facebook.com/SidingSpringObservatory",
   "rfs_total_fire_ban": {
     "today": "NO",
     "tomorrow": "NO"
   },
   "bom_cross_check": {
-    "today": "HIGH",
-    "tomorrow": "HIGH",
+    "districts": {
+      "North Western": {
+        "today": "not listed",
+        "tomorrow": "HIGH"
+      },
+      "Upper Central West Plains": {
+        "today": "not listed",
+        "tomorrow": "HIGH"
+      }
+    },
+    "compared_days": [
+      "tomorrow"
+    ],
     "agrees": true
   },
-  "updated": "2026-12-09T13:44+11:00",
+  "updated": "2026-12-09T18:27+11:00",
   "expires": "2026-12-10T13:00Z"
 }
