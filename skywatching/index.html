@@ -49,6 +49,8 @@
   footer{margin-top:56px;background:var(--bar);padding:28px 20px;text-align:center;color:var(--muted);font-size:15px}
   footer .name{font-family:'Playfair Display',Georgia,serif;color:var(--purple);font-size:22px;display:block;margin-bottom:6px}
   footer a{color:var(--text)}
+  /* Optional: centre a lone card on the last row of the public grid (desktop only) */
+  @media(min-width:720px){.grid.three>article.card:last-child:nth-child(3n+1){grid-column:2}}
 </style>
 </head>
 <body>
@@ -74,6 +76,16 @@
         <div class="actions">
           <a class="btn" href="https://www.beyondtheskystargazing.com.au/" target="_blank" rel="noopener">Visit website</a>
           <a class="btn quiet" href="https://www.google.com/maps/search/?api=1&amp;query=The+Getaway+Tourist+Park+Coonabarabran+NSW" target="_blank" rel="noopener">Map</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="logo dark"><img src="assets/dark-sky-hill.svg" alt="Dark Sky Hill logo"></div>
+        <h3>Dark Sky Hill Observatory</h3>
+        <p>Guided skywatching sessions at Dark Sky Hill Observatory, 68 Carmichael Lane, Coonabarabran, with a 180-degree view of the sky beside Australia's first Dark Sky Park.</p>
+        <div class="actions">
+          <a class="btn" href="https://darkskyeco.github.io/plan-your-experience/" target="_blank" rel="noopener">Book now</a>
+          <a class="btn" href="https://darkskyhill.com.au/" target="_blank" rel="noopener">Visit website</a>
+          <a class="btn quiet" href="https://www.google.com/maps/search/?api=1&amp;query=Dark+Sky+Hill+68+Carmichael+Lane+Coonabarabran+NSW+2357" target="_blank" rel="noopener">Map</a>
         </div>
       </article>
       <article class="card">
