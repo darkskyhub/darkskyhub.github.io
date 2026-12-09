@@ -1,0 +1,21 @@
+{
+  "state": "none",
+  "dates": [],
+  "rating": {
+    "today": "HIGH",
+    "tomorrow": "HIGH"
+  },
+  "district": "North Western",
+  "facebook": "https://www.facebook.com/SidingSpringObservatory",
+  "rfs_total_fire_ban": {
+    "today": "NO",
+    "tomorrow": "NO"
+  },
+  "bom_cross_check": {
+    "today": "HIGH",
+    "tomorrow": "HIGH",
+    "agrees": true
+  },
+  "updated": "2026-12-09T13:44+11:00",
+  "expires": "2026-12-10T13:00Z"
+}
