@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Community events in Coonabarabran | Local Services and Supporters of Dark Sky Hub</title>
+<meta name="description" content="Free, regular community-run activities in Coonabarabran, starting with the Saturday morning Sky River Path parkrun.">
+<link rel="icon" href="../assets/hub.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#000;--bar:#070119;--purple:#7461c4;--purple-deep:#604c9e;--text:#ecebed;--muted:#a9a6b0;--card:#0c0a14;--line:#2a2540}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--text);font-family:'Source Sans 3','Source Sans Pro',Arial,sans-serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  header{background:var(--bar);padding:14px 20px;display:flex;align-items:center;gap:14px}
+  header img{width:56px;height:56px;border-radius:50%}
+  header .brand{text-decoration:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+  nav.cats{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:12px 16px 14px;background:var(--bar);border-top:1px solid var(--line)}
+  nav.cats a{display:inline-block;text-decoration:none;color:var(--muted);font-size:15px;font-weight:600;padding:10px 12px;border-radius:3px;border:1px solid transparent}
+  nav.cats a[aria-current="page"]{color:#fff;border-color:var(--purple)}
+  nav.cats a:hover,nav.cats a:focus{color:#fff}
+  main{max-width:1080px;margin:0 auto;padding:36px 20px 20px}
+  h1,h2{font-family:'Playfair Display',Georgia,serif;font-weight:400;color:var(--purple);text-align:center;margin:0}
+  h1{font-size:clamp(32px,7vw,48px);line-height:1.15}
+  h1.wide{font-size:clamp(26px,6vw,40px)}
+  .eyebrow{text-align:center;text-transform:uppercase;letter-spacing:.14em;font-size:13px;font-weight:600;color:var(--muted);margin:0 0 10px}
+  .rule{width:48px;height:1px;background:#444;margin:20px auto 24px}
+  .intro{max-width:680px;margin:0 auto 12px;text-align:center;color:var(--muted)}
+  .intro strong{color:var(--text);font-weight:600}
+  .grid{display:grid;gap:18px;grid-template-columns:1fr;margin-top:28px}
+  @media(min-width:720px){.grid{grid-template-columns:repeat(2,1fr)}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px;display:flex;flex-direction:column;gap:12px}
+  .card h2,.card h3{margin:0;font-family:'Source Sans 3','Source Sans Pro',Arial,sans-serif;font-size:22px;font-weight:600;color:#fff;text-align:left}
+  .card p{margin:0;color:var(--muted);font-size:17px}
+  .address{color:var(--text)}
+  .phone{display:inline-flex;align-items:center;justify-content:center;align-self:flex-start;min-height:48px;padding:12px 18px;border:1px solid #fff;border-radius:3px;font-size:22px;font-weight:700;letter-spacing:.03em;text-decoration:none;color:#fff;line-height:1.2;white-space:nowrap}
+  .phone:hover,.phone:focus{background:#fff;color:#000}
+  .phones{display:flex;flex-wrap:wrap;gap:10px}
+  .website,.label{color:var(--muted);font-size:16px;word-break:break-word}
+  .website span{color:var(--text)}
+  .note{max-width:680px;margin:44px auto 0;text-align:center;color:var(--muted);font-size:16px}
+  footer{margin-top:56px;background:var(--bar);padding:28px 20px;text-align:center;color:var(--muted);font-size:15px}
+  footer .name{font-family:'Playfair Display',Georgia,serif;color:var(--purple);font-size:22px;display:block;margin-bottom:6px}
+  footer a{color:var(--text)}
+  .emergency{grid-column:1/-1;text-align:center;align-items:center;padding:28px 22px;border-color:var(--purple)}
+  .emergency h2{text-align:center;font-size:clamp(26px,6vw,36px);font-family:'Playfair Display',Georgia,serif;font-weight:400;color:var(--purple)}
+  .phone.huge{font-size:clamp(52px,18vw,84px);padding:18px 28px;min-height:88px;letter-spacing:.08em}
+  .btn{display:inline-flex;align-items:center;justify-content:center;align-self:flex-start;min-height:48px;padding:12px 14px;border:1px solid #fff;border-radius:3px;font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:#fff;white-space:nowrap}
+  .btn:hover,.btn:focus{background:#fff;color:#000}
+  .section-head{margin-top:48px;text-align:center}
+  .section-head h2{font-size:clamp(26px,5.5vw,36px)}
+  .card.rich{gap:14px}
+  .card-desc{color:var(--text);font-size:17px}
+  .card-links{display:flex;flex-wrap:wrap;gap:10px}
+  .card-links .btn{flex:1 1 6.2rem;justify-content:center;text-align:center;white-space:nowrap}
+  .card-logo{display:flex;align-items:center;justify-content:center;background:#fff;border-radius:4px;padding:10px 14px;min-height:72px}
+  .card-logo.dark-plate{background:#0b1018}
+  .card-logo.bleed{padding:0;background:transparent;min-height:0}
+  .card-logo img{display:block;max-width:100%;width:auto;height:auto;max-height:56px;object-fit:contain}
+  .card-logo.bleed img{width:100%;max-height:none;border-radius:4px}
+
+  .free-head{margin-top:56px;text-align:center}
+  .free-head h2{font-size:clamp(26px,5.5vw,36px)}
+  .free-sub{font-family:'Source Sans 3','Source Sans Pro',Arial,sans-serif;font-size:20px;font-weight:600;color:#fff;text-align:left;margin:34px 0 4px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  .free-note{color:var(--muted);font-size:16px;margin:6px 0 0}
+  ul.free-list{list-style:none;margin:0;padding:0}
+  ul.free-list>li{border-bottom:1px solid var(--line);padding:16px 2px}
+  .free-name{font-size:20px;font-weight:600;color:#fff;margin:0 0 4px}
+  .free-type{color:var(--muted);font-size:15px;margin:0 0 4px}
+  .free-links{display:flex;flex-direction:column;gap:0}
+  .free-links a{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--text);text-decoration:none;font-size:17px;word-break:break-word;overflow-wrap:anywhere}
+  .free-links a span{border-bottom:1px solid #4a4466}
+  .free-links a:hover span,.free-links a:focus span{border-bottom-color:#fff}
+  .free-links svg{flex:0 0 22px;width:22px;height:22px;fill:none;stroke:var(--purple);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  @media(min-width:900px){
+    ul.free-list>li{display:grid;grid-template-columns:minmax(220px,1.1fr) 3fr;gap:4px 24px;align-items:start}
+    .free-name{grid-column:1}
+    .free-type{grid-column:1}
+    .free-links{grid-column:2;grid-row:1/span 2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <a href="https://darkskyhub.com.au"><img src="../assets/hub.svg" alt="Dark Sky Hub"></a>
+  <a class="brand" href="https://darkskyhub.com.au">Dark Sky Hub</a>
+</header>
+<nav class="cats" aria-label="Listing pages">
+<a href="../index.html">Directory</a>
+<a href="https://darkskyhub.github.io/skywatching/">Skywatching</a>
+<a href="../stay/">Places to stay</a>
+<a href="../eat/">Places to eat</a>
+<a href="../supplies/">Places to get supplies</a>
+<a href="../shops/">Gifts, hardware and mechanical</a>
+<a href="../emergency/">Medical and emergency</a>
+<a href="../community/" aria-current="page">Community events</a>
+</nav>
+<main>
+  <p class="eyebrow">Directory</p>
+  <h1>Community events</h1>
+  <div class="rule"></div>
+  <p class="intro"><strong>Free, regular activities run by the Coonabarabran community.</strong> This page is part of the Dark Sky Hub Directory of Local Services and Supporters. It lists regular community-run activities that visitors and locals are welcome to join. It is not a general events calendar. Please check details with the organisers before you go.</p>
+  <div class="grid">
+<article class="card">
+<h3>Sky River Path parkrun</h3>
+<p>A free, friendly weekly 5 km community walk, jog or run, run by volunteers. Every Saturday at 8:00 am. Register once online before your first visit and bring a scannable barcode. Many people head to local cafes for a coffee afterwards.</p>
+<p class="address">Sky River Path, Neilson Park, Essex Street, Coonabarabran NSW 2357</p>
+<div class="card-links"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Neilson+Park%2C+Essex+Street%2C+Coonabarabran+NSW+2357" target="_blank" rel="noopener">Directions</a><a class="btn" href="https://www.parkrun.com.au/skyriverpath/" target="_blank" rel="noopener">Website</a><a class="btn" href="mailto:skyriverpath@parkrun.com">Email</a></div>
+<p class="website">Website: <span>www.parkrun.com.au/skyriverpath</span></p>
+</article>
+</div>
+  <p class="note">Compiled from publicly available information. To update or remove a listing, contact <a href="mailto:info@darkskyhub.com.au">info@darkskyhub.com.au</a>.</p>
+</main>
+<footer>
+  <span class="name">Dark Sky Hub</span>
+  <a href="mailto:info@darkskyhub.com.au">info@darkskyhub.com.au</a><br>
+  <a href="https://www.darkskyhub.com.au">www.darkskyhub.com.au</a>
+</footer>
+</body>
+</html>
